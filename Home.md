@@ -1,1 +1,1 @@
-Welcome to the cliboa wiki!
+[scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
