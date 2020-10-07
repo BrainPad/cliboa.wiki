@@ -71,3 +71,5 @@ scenario:
         - orange
         - lemon
 ```
+
+"Next step":https://github.com/BrainPad/cliboa/wiki/scenario.yml---step2
