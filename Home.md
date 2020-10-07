@@ -1,1 +1,1 @@
-[scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
+[About scenario and step](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
