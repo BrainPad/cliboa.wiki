@@ -30,6 +30,31 @@ scenario:
   - step: execute sample step
     class: SampleStep
 ```
-# Now, the simplest scenario is complete.
+
+Now, the simplest scenario is complete.
 This scenario is only to execute SampleStep.
 
+Let's move on to the next.
+
+Cliboa allows you to give parameters when executing steps.
+To do so, add "arguments" block for the step.
+```
+scenario:
+  - step: execute sample step
+    class: SampleStep
+    arguments:
+```
+And then define the parameters you want to pass in it.
+(Not all parameters are allowed to pass in it, see documentation of individual classes what can be passed)
+```
+scenario:
+  - step: execute sample step
+    class: SampleStep
+    arguments:
+      foo: test value
+```
+The parameters passed in this way, you are be able to use in the class with the way like the below.
+It can NOT be taken form args, or kwargs.
+```
+print(self._foo)
+```
