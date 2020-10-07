@@ -53,8 +53,8 @@ scenario:
     arguments:
       foo: test value
 ```
-The parameters passed in this way, you are be able to use in the class with the way like the below.
-It can NOT be taken form args, or kwargs.
+The parameters passed in this way, you are be able to use it inside from the class with the way like the below.
+It can NOT be taken from args, or kwargs.
 ```
 print(self._foo)
 ```
