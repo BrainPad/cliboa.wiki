@@ -58,3 +58,16 @@ It can NOT be taken form args, or kwargs.
 ```
 print(self._foo)
 ```
+You can also pass multiple parameters.
+```
+scenario:
+  - step: execute sample step
+    class: SampleStep
+    arguments:
+      foo: test value
+      num: 12345
+      arr:
+        - apple
+        - orange
+        - lemon
+```
