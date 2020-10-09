@@ -1,1 +1,0 @@
-[About scenario and step](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
