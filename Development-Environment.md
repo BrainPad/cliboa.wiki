@@ -10,14 +10,14 @@ Install git, docker, docker-compose, python, pipenv or etc...
 * https://pipenv.pypa.io/en/latest/install/#installing-pipenv
 
 
-# Build Local Environment
+# Build docker container
 
 ```
 # Firstly, clone cliboa repository on your local computer
 cd /usr/local
 git clone https://github.com/BrainPad/cliboa.git
 
-# It is possible to develop under cliboa dir on your local computer. Bind in Dockerfile synchronizes src code to that on docker container. 
+# It is possible to develop under cliboa directory on your local computer. Bind in Dockerfile synchronizes src code to that on docker container. 
 cd cliboa
 
 # Build docker image
@@ -36,11 +36,9 @@ CONTAINER ID        IMAGE                      COMMAND             CREATED      
 docker exec -it cliboa_debian_dev bash
 root@4e288fb3bf40:/#
 
-# It is possible to develop under cliboa dir on docker container
+# It is possible to develop under cliboa directory on docker container
 cd /usr/local/cliboa
 
-# install dependencies
-pipenv install Pipfile
 ```
 
 
