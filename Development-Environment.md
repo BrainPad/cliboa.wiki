@@ -52,7 +52,7 @@ pipenv install --dev
 ```
 
 
-# unit test
+# unittest
 ```
 cd /usr/local/cliboa
 
