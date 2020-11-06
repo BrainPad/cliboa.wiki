@@ -59,7 +59,7 @@ cd /usr/local/cliboa
 pipenv run coverage
 ```
 
-# Linter
+# Format
 ```
 cd /usr/local/cliboa
 
