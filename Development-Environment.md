@@ -2,7 +2,7 @@
 Explain about cliboa local development envieonment.
 
 # Requirements
-Install git, docker, docker-composer, python, pipenv or etc...
+Install git, docker, docker-compose, python, pipenv or etc...
 * https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 * https://docs.docker.com/get-docker/
 * https://docs.docker.com/compose/install/
