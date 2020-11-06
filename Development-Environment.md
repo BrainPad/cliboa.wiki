@@ -48,10 +48,13 @@ pipenv install Pipfile
 ```
 cd /usr/local/cliboa
 python3 tools/script/init_dev.py
+
+# install dependencies
+pipenv install --dev
 ```
 
 
-# Unit test
+# unit test
 ```
 cd /usr/local/cliboa
 
@@ -59,7 +62,7 @@ cd /usr/local/cliboa
 pipenv run coverage
 ```
 
-# Format
+# format
 ```
 cd /usr/local/cliboa
 
