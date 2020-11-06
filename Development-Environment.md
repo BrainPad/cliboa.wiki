@@ -7,7 +7,7 @@ Install git, docker, docker-compose, python, pipenv or etc...
 * https://docs.docker.com/get-docker/
 * https://docs.docker.com/compose/install/
 * https://docs.python-guide.org
-* https://pipenv-fork.readthedocs.io/en/latest/install.html
+* https://pipenv.pypa.io/en/latest/install/#installing-pipenv
 
 
 # Build Local Environment
