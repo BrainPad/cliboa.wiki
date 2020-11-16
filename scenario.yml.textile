@@ -76,7 +76,7 @@ scenario:
 
 *Chapter2: Advanced usage*
 
-scenario.yml provides some special features which make you to use Cliboa more flexibly.
+scenario.yml provides some special features which makes you to use Cliboa more flexibly.
 
 * _listener_
 If you want to do some common processing(ex. log output) before and after steps, listener is very suitable.
