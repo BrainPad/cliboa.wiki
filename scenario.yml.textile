@@ -85,8 +85,7 @@ In addition, you can create and customize any listeners.
 ```
 scenario:
   - step: execute sample step
-    listeners: 
-      - SampleListener
+    listeners: SampleListener
     class: SampleStep
     arguments:
       foo: test value
