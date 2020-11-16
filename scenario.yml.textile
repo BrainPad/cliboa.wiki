@@ -81,7 +81,8 @@ scenario.yml provides some special features which make you to use Cliboa more fl
 _listener_
 If you want to do some common processing(ex. log output) before and after steps, listener is very suitable.
 By default, Cliboa implements StepStatusListener in all steps which is just output log before and after steps.
-In addition, you can create and customize any listeners.
+In addition, you can add any extra listeners if you need.
+Ex.
 ```
 scenario:
   - step: execute sample step
