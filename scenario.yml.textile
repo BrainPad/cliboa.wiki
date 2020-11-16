@@ -82,6 +82,15 @@ _listener_
 If you want to do some common processing(ex. log output) before and after steps, listener is very suitable.
 By default, Cliboa implements StepStatusListener in all steps which is just output log before and after steps.
 In addition, you can create and customize any listeners.
+```
+scenario:
+  - step: execute sample step
+    listeners: 
+      - SampleListener
+    class: SampleStep
+    arguments:
+      foo: test value
+```
 
 _symbol_
 Allows parameters defined in one step to be used in another step.
