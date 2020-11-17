@@ -98,7 +98,7 @@ This makes you to avoid writing same arguments over and over.
 To do so, just set the value defined in one step to the symbol for another step.
 Example below is a scenario that is download a file from sftp, and then delete it after that.
 Instead of setting arguments for SftpDownloadFileDelete, but symbol is set.
-So it can get an exactly the same arguments with SftpDownload and connect the sftp server to delete the file.
+So it can use an exactly the same arguments with SftpDownload and connect the sftp server to delete the file.
 ```
 scenario:
   - step: file download
