@@ -36,7 +36,7 @@ This scenario is only to execute SampleStep.
 
 Let's move on to the next.
 
-Cliboa allows you to give parameters when executing steps.
+Cliboa allows you to give arguments when executing steps.
 To do so, add "arguments" block for the step.
 ```
 scenario:
@@ -44,8 +44,8 @@ scenario:
     class: SampleStep
     arguments:
 ```
-And then define the parameters you want to pass in it.
-(Not all parameters are allowed to pass in it, see documentation of individual classes what can be passed)
+And then define the arguments you want to pass in it.
+(Not all arguments are allowed to pass in it, see documentation of individual classes what can be passed)
 ```
 scenario:
   - step: execute sample step
@@ -53,12 +53,12 @@ scenario:
     arguments:
       foo: test value
 ```
-The parameters passed in this way, you are be able to use them inside the class with the way like the below.
+The arguments passed in this way, you are be able to use them inside the class with the way like the below.
 It can NOT be taken from args, or kwargs.
 ```
 print(self._foo)
 ```
-You can also pass multiple parameters.
+You can also pass multiple arguments.
 ```
 scenario:
   - step: execute sample step
@@ -93,8 +93,28 @@ scenario:
 ```
 
 * _symbol_
-Allows parameters defined in one step to be used in another step.
-This makes you to avoid writing same parameters over and over.
+Allows arguments defined in one step to be used in another step.
+This makes you to avoid writing same arguments over and over.
+To do so, just set the value defined in one step to the symbol for another step.
+Example below is a scenario that is download a file from sftp, and then delete it after that.
+Instead of setting arguments for SftpDownloadFileDelete, but symbol is set.
+So it can get an exactly the same arguments with SftpDownload and connect the sftp server to delete the file.
+```
+scenario:
+  - step: file download
+    class: SftpDownload
+    arguments:
+      host: dummyhost.com
+      user: root
+      password: password
+      src_dir: /home/foo
+      src_pattern: item\.csv
+      dest_dir: /usr/local/data
+
+  - step: file delete
+    class: SftpDownloadFileDelete
+    symbol: file download
+```
 
 * _parallel_
 Cliboa basically is a sequential operation of waiting for the step result and then executing the next step.
