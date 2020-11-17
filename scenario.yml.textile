@@ -115,6 +115,10 @@ scenario:
     class: SftpDownloadFileDelete
     symbol: file download
 ```
+Note:Arguments set with symbol is abled to get via the method below
+```
+val = get_step_argument("host")
+```
 
 * _parallel_
 Cliboa basically is a sequential operation of waiting for the step result and then executing the next step.
