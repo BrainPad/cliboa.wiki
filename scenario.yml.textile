@@ -117,7 +117,8 @@ scenario:
 ```
 Note: Arguments set with symbol is abled to get via the method defined in super class
 ```
-val = super().get_step_argument("host")
+host = super().get_step_argument("host")
+user = super().get_step_argument("user")
 ```
 
 * _parallel_
