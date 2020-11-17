@@ -115,7 +115,7 @@ scenario:
     class: SftpDownloadFileDelete
     symbol: file download
 ```
-Note: Arguments set with symbol is abled to get via the method below
+Note: Arguments set with symbol is abled to get via the method defined in super class
 ```
 val = get_step_argument("host")
 ```
