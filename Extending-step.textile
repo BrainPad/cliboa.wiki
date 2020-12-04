@@ -11,7 +11,7 @@ Here, as an example, create a custom class that just outputs the log.
 ```
 class CustomStep(BaseStep)
 ```
-# Then, override a method "execute" which is actually do something(Also recommend you to override __init__).
+# Then, override a method "execute" which is actually do something(Also recommend you to override __init__ too).
 ```
 class CustomStep(BaseStep)
     def __init__(self):
@@ -21,7 +21,7 @@ class CustomStep(BaseStep)
 ```
 # Finally, implement in execute method whatever you want.
 ```
-c1. lass CustomStep(BaseStep)
+class CustomStep(BaseStep)
     def __init__(self):
         super().__init__()
 
