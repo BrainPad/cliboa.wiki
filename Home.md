@@ -1,7 +1,7 @@
 ## Users
 
 - [About scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
-
+- [Extending step](https://github.com/BrainPad/cliboa/wiki/Extending-step)
 
 ## Developers
 
