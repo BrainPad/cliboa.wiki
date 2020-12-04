@@ -8,16 +8,23 @@ Also, parent class of all classes must be BaseStep class.
 Here, as an example, create a custom class that just outputs the log.
 
 # The first thing you need to is create a class and extends BaseStep.
-
 ```
 class CustomStep(BaseStep)
 ```
-
 # Then, override a method "execute" which is actually do something(Also recommend you to override __init__).
+```
+class CustomStep(BaseStep)
+    def __init__(self):
+        super().__init__()
+
+    def execute(self, *args):
+```
+# Finally, implement in execute method whatever you want.
 ```
 c1. lass CustomStep(BaseStep)
     def __init__(self):
         super().__init__()
+
     def execute(self, *args):
+        print("Hell world")
 ```
-# Finally, 
