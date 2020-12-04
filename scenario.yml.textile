@@ -124,5 +124,30 @@ user = super().get_step_argument("user")
 * _parallel_
 Cliboa basically is a sequential operation of waiting for the step result and then executing the next step.
 But this parameter allows it to be executed asynchronously without waiting for the completion of the step.
+When executing steps in parallel, define "parallel" for the block above steps.
+Fork steps will be executed by multi process operation, NOT executed by multi threading.
+(A python process is launched for each step)
+Which means more steps in parallel you define is more OS memory is used.
+```
+scenario:
+  parallel:
+    - step: file download
+      class: SftpDownload
+      arguments:
+        host: dummyhost.com
+        user: root
+        password: password
+        src_dir: /home/foo
+        src_pattern: item\.csv
+        dest_dir: /usr/local/data
 
-under construction
+    - step: file download
+      class: SftpDownload
+      arguments:
+        host: dummyhost.com
+        user: root
+        password: password
+        src_dir: /home/bar
+        src_pattern: data\.csv
+        dest_dir: /usr/local/data
+```
