@@ -10,12 +10,14 @@ Here, as an example, create a custom class which just outputs the log.
 # The first thing you need to do is create a new file and define a custom class which has BaseStep class as parent
 ・example.py
 ```
-class CustomStep(BaseStep)
+from cliboa.scenario.base import BaseStep
+class CustomStep(BaseStep):
 ```
 # Then, override a method "execute" which is actually do something(Also recommend you to override __init__ too).
 ・example.py
 ```
-class CustomStep(BaseStep)
+from cliboa.scenario.base import BaseStep
+class CustomStep(BaseStep):
     def __init__(self):
         super().__init__()
 
@@ -24,12 +26,13 @@ class CustomStep(BaseStep)
 # Implement in execute method whatever you want.
 ・example.py
 ```
-class CustomStep(BaseStep)
+from cliboa.scenario.base import BaseStep
+class CustomStep(BaseStep):
     def __init__(self):
         super().__init__()
 
     def execute(self, *args):
-        print("Hello world")
+        print("This is custom class.")
 ```
 # Finally, register this class in environment.py(Either PROJECT_CUSTOM_CLASSES or COMMON_CUSTOM_CLASSES) 
 ・environment.py
