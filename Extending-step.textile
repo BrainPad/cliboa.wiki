@@ -35,6 +35,7 @@ class CustomStep(BaseStep):
         print("This is custom class.")
 ```
 # You can also add argument parameters if required.
+Parameters are set via the setter method which is the same name as the parameter names.
 ```
 from cliboa.scenario.base import BaseStep
 class CustomStep(BaseStep):
