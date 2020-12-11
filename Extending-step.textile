@@ -31,10 +31,17 @@ class CustomStep(BaseStep)
     def execute(self, *args):
         print("Hello world")
 ```
-# Finally, register this class in environment.py(Either PROJECT_CUSTOM_CLASSES or COMMON_CUSTOM_CLASSES) and then it will be available within Cliboa.
+# Finally, register this class in environment.py(Either PROJECT_CUSTOM_CLASSES or COMMON_CUSTOM_CLASSES) 
 ・environment.py
 ```
 COMMON_CUSTOM_CLASSES = ["example.CustomStep"]
+```
+Now new custom class is available like an example below.
+・scenario.yml
+```
+scenario:
+  - step: call custom step
+    class: CustomStep
 ```
 
 *Chapter2: Listener extention*
