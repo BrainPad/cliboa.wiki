@@ -34,6 +34,21 @@ class CustomStep(BaseStep):
     def execute(self, *args):
         print("This is custom class.")
 ```
+# You can also add argument parameters if required.
+```
+from cliboa.scenario.base import BaseStep
+class CustomStep(BaseStep):
+    def __init__(self):
+        super().__init__()
+        self._foo = None
+
+    def foo(self, foo):
+        self._foo = foo
+
+    def execute(self, *args):
+        print("This is custom class.")
+        print(self._foo)
+```
 # Finally, register this class in environment.py(Either PROJECT_CUSTOM_CLASSES or COMMON_CUSTOM_CLASSES) 
 ・environment.py
 ```
@@ -45,6 +60,8 @@ Now new custom class is available like an example below.
 scenario:
   - step: call custom step
     class: CustomStep
+    arguments:
+      foo: Hello
 ```
 
 ***
