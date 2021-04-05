@@ -1,30 +1,30 @@
 *Chapter1: Create scenario.yml and basic usage*
 
-There are two things what you need to understand scenario.yml for Cliboa is "scenario", and "step"
+There are two things that you need to understand scenario.yml for Cliboa is "scenario", and "step"
 
-"scenario" represents the entire process and "step" represents individual processes.
-Cliboa executes all steps defined in scenario one by one to the end.
-In this page let us guild you how to create scenario.yml for Cliboa.
+"scenario" represents the entire process and "step" represents the individual processes.
+Cliboa executes all steps defined in the scenario one by one up to the end.
+In this page we will guide you on how to create the cenario.yml for Cliboa.
 
 # The first thing you need to do is create a new file named scenario.yml.
 As I already mentioned "scenario" stands for the entire process,
-which means you must start with "scenario" for the very top of structure.
+which means you must start with "scenario" for the very top of the structure
 ```
 scenario
 ```
-# Under the "scenario",  define "step" to actually will be  executed.
-You can define multiple steps, so define them as an array.
+# Under the "scenario",  define the "step" that will actually be executed
+You are able to define multiple steps. Do so by defining them as an array.
 ```
 scenario:
   - step:
 ```
-# You can also give the step a name or comment which is easy to understand what it is.
+# You can give each step a name or comment so that its easy to understand what it is.
 ```
 scenario:
   - step: execute sample step
 ```
-# There are some required parameters and optional parameters for each steps.
-All steps must define "class" parameter.
+# There are some required parameters and optional parameters for each step.
+All steps must be defined as "class" parameter.
 ```
 scenario:
   - step: execute sample step
@@ -32,20 +32,19 @@ scenario:
 ```
 
 Now, the simplest scenario is complete.
-This scenario is only to execute SampleStep.
-
-Let's move on to the next.
+This scenario primarily functions to execute the SampleStep.
+Let's move on to the next step.
 
 Cliboa allows you to give arguments when executing steps.
-To do so, add "arguments" block for the step.
+To do so, add a "arguments" block for the step.
 ```
 scenario:
   - step: execute sample step
     class: SampleStep
     arguments:
 ```
-And then define the arguments you want to pass in it.
-(Not all arguments are allowed to pass in it, see documentation of individual classes what can be passed)
+And then define the arguments you want to place in it.
+(Not all arguments are allowed to placed in it, see documentation of individual classes what can be placed)
 ```
 scenario:
   - step: execute sample step
@@ -53,7 +52,7 @@ scenario:
     arguments:
       foo: test value
 ```
-The arguments passed in this way, you are be able to use them inside the class with the way like the below.
+The arguments which are placed, can be used inside the class as you would like to below.
 It can NOT be taken from args, or kwargs.
 ```
 print(self._foo)
