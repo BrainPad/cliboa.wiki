@@ -45,9 +45,6 @@ cd /usr/local/cliboa
 ## initialize development environment
 ```
 # install dependencies
-pip3 install pipenv
-pip3 install cliboa
-
 pipenv install --dev
 
 cd /usr/local/cliboa
