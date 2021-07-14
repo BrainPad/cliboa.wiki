@@ -38,7 +38,6 @@ root@4e288fb3bf40:/#
 
 # it is possible to develop under cliboa directory on docker container
 cd /usr/local/cliboa
-
 ```
 
 
@@ -49,7 +48,6 @@ pipenv install --dev
 
 cd /usr/local/cliboa
 python3 tools/script/init_dev.py
-
 ```
 
 
