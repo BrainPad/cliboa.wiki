@@ -15,8 +15,8 @@ cliboa
        └ template # files that require when install
        └ test
        └ util # utility classes
-  └ conf # unit test用設定ファイル
-  └ docs # Documents
+  └ conf # configuration
+  └ docs # documents
   └ img  # image files
   └ tools
       └ docker # docker related files
