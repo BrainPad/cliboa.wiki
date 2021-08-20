@@ -1,6 +1,6 @@
 ## Users
 
-* [How to communicate for users](https://github.com/BrainPad/cliboa/wiki/How-to-Communicate-for-Users)
+* [How to communicate](https://github.com/BrainPad/cliboa/wiki/How-to-Communicate-for-Users)
 * [About scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
 * [Extending step](https://github.com/BrainPad/cliboa/wiki/Extending-step)
 
@@ -8,7 +8,6 @@
 ## Developers
 
 * [How to Contribute](https://github.com/BrainPad/cliboa/blob/master/CONTRIBUTING.md)
-* [How to communicate for Developers]()
 * [Development Environment](https://github.com/BrainPad/cliboa/wiki/Development-Environment)
 * Design Specification
   * [Directory Structure](https://github.com/BrainPad/cliboa/wiki/Directory-Structure)
