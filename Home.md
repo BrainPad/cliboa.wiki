@@ -1,8 +1,9 @@
 ## Users
 
-- [About scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
-- [Extending step](https://github.com/BrainPad/cliboa/wiki/Extending-step)
-- [How to communicate for users]()
+* [How to communicate for users](https://github.com/BrainPad/cliboa/wiki/How-to-Communicate-for-Users)
+* [About scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
+* [Extending step](https://github.com/BrainPad/cliboa/wiki/Extending-step)
+
 
 ## Developers
 
