@@ -21,4 +21,9 @@
     * Refactoring scenario layer is necessary.
 * CI/CD
   * Add black, isort check
+    * Add black --check, isort -rc --check to CI
+  * Add layer dependency check 
+    * Add import-linter to CI
+* Security
+  * Update pypi packages with vulnabilities checked by GitHub
    
