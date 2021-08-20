@@ -1,6 +1,6 @@
 ## Users
 
-* [How to communicate](https://github.com/BrainPad/cliboa/wiki/How-to-Communicate-for-Users)
+* [How to communicate](https://github.com/BrainPad/cliboa/wiki/How-to-Communicate)
 * [About scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
 * [Extending step](https://github.com/BrainPad/cliboa/wiki/Extending-step)
 
