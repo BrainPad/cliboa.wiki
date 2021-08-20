@@ -2,6 +2,7 @@
 
 - [About scenario.yml](https://github.com/BrainPad/cliboa/wiki/scenario.yml)
 - [Extending step](https://github.com/BrainPad/cliboa/wiki/Extending-step)
+- [Communication]()
 
 ## Developers
 
@@ -11,6 +12,6 @@
   * [Directory Structure](https://github.com/BrainPad/cliboa/wiki/Directory-Structure)
 * Rules
   * [Style Guide](https://github.com/BrainPad/cliboa/wiki/Style-Guide)
-
 * Planning
   * [Road Map](https://github.com/BrainPad/cliboa/wiki/Roadmap)
+* [Communication]()
