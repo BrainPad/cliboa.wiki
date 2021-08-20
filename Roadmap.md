@@ -6,10 +6,12 @@
   * Add PostgreRead and PostgreWrite
     * Complete PR, https://github.com/BrainPad/cliboa/pull/126
   * Add RedshiftDownload
-    * Add RedshiftDownload step class by old architecture 
+    * Add RedshiftDownload step class by the current architecture 
   * Add lazy load for environment.py
     * Add functionalities, lazy loading to environment.py
 * Refactoring, Improvements
+  * Refactor pipenv to poetry
+    * pipenv is slow to install, so replace pipenv to poetry. However, pipenv scripts are useful so use them continuously.
   * Refactor several util classes to adapter classes
     * Regactoring targets: csv.py,file.py,ftp_util.py,gcp.py,gpg.py,http.py,sftp.py,sqlite.py
   * Integrate ETL error handling
