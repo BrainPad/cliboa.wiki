@@ -12,8 +12,6 @@
     * pipenv is slow to install, so replace pipenv to poetry. However, pipenv scripts are useful so use them continuously.
   * Refactor several util classes to adapter classes
     * Regactoring targets: csv.py,file.py,ftp_util.py,gcp.py,gpg.py,http.py,sftp.py,sqlite.py
-  * Delete deprecated logics
-    * There are many deprecated logics, so delete them.
   * Integrate ETL error handling
     * Currently ETL error handling is not integrated, so unify error handling.
   * Refactor layer structure
@@ -22,8 +20,8 @@
     * Separate ETL processing like cliboa.SftpDownload or cliboa.BigQueryWrite. @see https://github.com/cliboa
     * Refactoring scenario layer is necessary.
 * CI/CD
-  * Add black, isort check
-    * Add black --check, isort -rc --check to CI
+  * Add isort check
+    * Add isort -rc --check to CI
   * Add layer dependency check 
     * Add import-linter to CI
   * Add unit tests and make coverage higher
