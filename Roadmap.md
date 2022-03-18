@@ -1,10 +1,10 @@
 
-![cliboa roadmap](https://github.com/BrainPad/cliboa/blob/master/img/cliboa_roadmap202110.jpg)
+![cliboa roadmap](https://github.com/BrainPad/cliboa/blob/master/img/cliboa_roadmap202203.jpg)
 
 # Description of each items
 * New Feature
   * Add PostgreRead and PostgreWrite
-    * Complete PR, https://github.com/BrainPad/cliboa/pull/126
+    * Check https://github.com/BrainPad/cliboa/issues/294
   * Add lazy load for environment.py
     * Add functionalities, lazy loading to environment.py
 * Refactoring, Improvements
@@ -24,8 +24,6 @@
     * Add isort -rc --check to CI
   * Add layer dependency check 
     * Add import-linter to CI
-  * Add unit tests and make coverage higher
-    * Make statement coverage higher than now
 * Security
   * Update pypi packages with vulnabilities checked by GitHub
    
