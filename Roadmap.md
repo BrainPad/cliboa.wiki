@@ -1,5 +1,5 @@
 
-![cliboa roadmap](https://github.com/BrainPad/cliboa/blob/master/img/cliboa_roadmap202203.jpg)
+![cliboa roadmap](https://github.com/BrainPad/cliboa/blob/master/img/cliboa_roadmap_202204.jpg)
 
 # Description of each items
 * New Feature
@@ -20,8 +20,6 @@
     * Separate ETL processing like cliboa.SftpDownload or cliboa.BigQueryWrite. @see https://github.com/cliboa
     * Refactoring scenario layer is necessary.
 * CI/CD
-  * Add isort check
-    * Add isort -rc --check to CI
   * Add layer dependency check 
     * Add import-linter to CI
 * Security
