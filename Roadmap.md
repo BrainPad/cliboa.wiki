@@ -8,8 +8,6 @@
   * Add lazy load for environment.py
     * Add functionalities, lazy loading to environment.py
 * Refactoring, Improvements
-  * Refactor pipenv to poetry
-    * pipenv is slow to install, so replace pipenv to poetry. However, pipenv scripts are useful so use them continuously.
   * Refactor several util classes to adapter classes
     * Regactoring targets: csv.py,file.py,ftp_util.py,gcp.py,gpg.py,http.py,sftp.py,sqlite.py
   * Integrate ETL error handling
@@ -20,8 +18,6 @@
     * Separate ETL processing like cliboa.SftpDownload or cliboa.BigQueryWrite. @see https://github.com/cliboa
     * Refactoring scenario layer is necessary.
 * CI/CD
-  * Add layer dependency check 
-    * Add import-linter to CI
 * Security
   * Update pypi packages with vulnabilities checked by GitHub
    
