@@ -3,8 +3,6 @@
 
 # Description of each items
 * New Feature
-  * Add PostgreRead and PostgreWrite
-    * Check https://github.com/BrainPad/cliboa/issues/294
   * Add lazy load for environment.py
     * Add functionalities, lazy loading to environment.py
 * Refactoring, Improvements
