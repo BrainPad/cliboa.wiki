@@ -10,8 +10,6 @@
     * Regactoring targets: csv.py,file.py,ftp_util.py,gcp.py,gpg.py,http.py,sftp.py,sqlite.py
   * Integrate ETL error handling
     * Currently ETL error handling is not integrated, so unify error handling.
-  * Refactor layer structure
-    * Current layer structure is client->core->scenario->adapter->util. Modified structure is interface->core->scenario->adapter->util
   * Separate ETL processes to another pypi package
     * Separate ETL processing like cliboa.SftpDownload or cliboa.BigQueryWrite. @see https://github.com/cliboa
     * Refactoring scenario layer is necessary.
