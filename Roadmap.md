@@ -14,6 +14,7 @@
     * Separate ETL processing like cliboa.SftpDownload or cliboa.BigQueryWrite. @see https://github.com/cliboa
     * Refactoring scenario layer is necessary.
 * CI/CD
+  * Add SAST bandit
 * Security
   * Update pypi packages with vulnabilities checked by GitHub
    
