@@ -6,7 +6,7 @@
 ```
 cliboa
   └ cliboa
-    　　  └ adapter # adapter classes
+       └ adapter # adapter classes
        └ cli # scripts for command line
        └ common
        └ conf # configuration files
