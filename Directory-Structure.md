@@ -8,12 +8,12 @@ cliboa
   └ cliboa
        └ adapter # adapter classes
        └ cli # scripts for command line
-       └ common
+       └ common # common files
        └ conf # configuration files
        └ core # framework core logics
-       └ scenario
+       └ scenario # ETL logics
        └ template # files that require when install
-       └ test
+       └ test # unit test
        └ util # utility classes
   └ conf # configuration
   └ docs # documents
