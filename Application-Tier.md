@@ -3,9 +3,12 @@
 
 Roles of each tiers
 * interface
+  * interface between console and cliboa application
 * core
+  * objects to control cliboa core funtionalities
 * scenario
+  * ETL steps
 * adapter
-  *
+  * adapter objects
 * util
   * utility objects
