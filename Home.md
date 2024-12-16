@@ -12,6 +12,7 @@
 * Design Specification
   * [Directory Structure](https://github.com/BrainPad/cliboa/wiki/Directory-Structure)
   * [Application Tier](https://github.com/BrainPad/cliboa/wiki/Application-Tier)
+  * [Class Diagram](https://github.com/BrainPad/cliboa/wiki/Class-Diagram)
 * Rules
   * [Style Guide](https://github.com/BrainPad/cliboa/wiki/Style-Guide)
 * Planning
